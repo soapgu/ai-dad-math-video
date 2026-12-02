@@ -1,0 +1,186 @@
+{
+  "fps": 24,
+  "openingFrames": 1526,
+  "openingSongFrames": 246,
+  "openingSongSourceOffsetSeconds": 14.275,
+  "joinCrossfadeFrames": 2,
+  "joinSourceGain": 1.19,
+  "shots": {
+    "listen": {
+      "startFrame": 0,
+      "endFrame": 102
+    },
+    "sing": {
+      "startFrame": 102,
+      "endFrame": 261
+    }
+  },
+  "lyrics": [
+    {
+      "startFrame": 11,
+      "endFrame": 87,
+      "text": "会话总会为你而等待"
+    },
+    {
+      "startFrame": 115,
+      "endFrame": 168,
+      "text": "卸下一身的焦虑"
+    },
+    {
+      "startFrame": 178,
+      "endFrame": 253,
+      "text": "今夜尽管放心去入睡"
+    }
+  ],
+  "demo": {
+    "startFrame": 2856,
+    "titleFrames": 96,
+    "progressFrames": 120,
+    "completeFrames": 72
+  },
+  "collaboration": {
+    "panels": [
+      {
+        "frames": 103,
+        "label": "查阅资料",
+        "crop": [
+          10,
+          10,
+          401,
+          434
+        ],
+        "focus": [
+          0.68,
+          0.47
+        ]
+      },
+      {
+        "frames": 120,
+        "label": "提炼要点",
+        "crop": [
+          425,
+          10,
+          417,
+          434
+        ],
+        "focus": [
+          0.72,
+          0.42
+        ]
+      },
+      {
+        "frames": 120,
+        "label": "梳理代码",
+        "crop": [
+          855,
+          10,
+          435,
+          434
+        ],
+        "focus": [
+          0.7,
+          0.46
+        ]
+      },
+      {
+        "frames": 120,
+        "label": "设备联调",
+        "crop": [
+          1304,
+          10,
+          358,
+          434
+        ],
+        "focus": [
+          0.68,
+          0.7
+        ]
+      },
+      {
+        "frames": 120,
+        "label": "编写代码",
+        "crop": [
+          10,
+          457,
+          554,
+          468
+        ],
+        "focus": [
+          0.77,
+          0.42
+        ]
+      },
+      {
+        "frames": 120,
+        "label": "视频生成",
+        "crop": [
+          580,
+          457,
+          599,
+          468
+        ],
+        "focus": [
+          0.73,
+          0.47
+        ]
+      },
+      {
+        "frames": 120,
+        "label": "提交代码",
+        "crop": [
+          1196,
+          457,
+          466,
+          468
+        ],
+        "focus": [
+          0.57,
+          0.39
+        ]
+      }
+    ],
+    "instrumental": {
+      "startSeconds": 0.9,
+      "endSeconds": 14.38,
+      "crossfadeSeconds": 0.33,
+      "fadeOutSeconds": 0.45
+    },
+    "lyrics": [
+      {
+        "startFrame": 18,
+        "endFrame": 74,
+        "text": "Token 啊慢慢烧"
+      },
+      {
+        "startFrame": 77,
+        "endFrame": 155,
+        "text": "这一刻就把功能给完成"
+      },
+      {
+        "startFrame": 184,
+        "endFrame": 234,
+        "text": "有时快啊有时慢"
+      },
+      {
+        "startFrame": 246,
+        "endFrame": 325,
+        "text": "别把所有实现自己写"
+      },
+      {
+        "startFrame": 349,
+        "endFrame": 400,
+        "text": "开发语言多"
+      },
+      {
+        "startFrame": 412,
+        "endFrame": 485,
+        "text": "你不必每次重头学起"
+      }
+    ]
+  },
+  "wrapUp": {
+    "frames": 120,
+    "pullbackStartFrame": 6,
+    "holdStartFrame": 90
+  }
+}
