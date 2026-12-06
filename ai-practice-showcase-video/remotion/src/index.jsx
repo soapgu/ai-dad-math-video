@@ -4,6 +4,7 @@ import timeline from '../timeline.json';
 import {LyricSubtitle} from './LyricSubtitle';
 import {Demo, demoFrames} from './Demo';
 import {Collaboration, collaborationFrames} from './Collaboration';
+import {SingerOpening} from './SingerOpening';
 
 const width = 1920;
 const height = 1080;
@@ -49,6 +50,14 @@ function SongContinuation() {
 
 registerRoot(() => (
   <>
+    <Composition
+      id="SingerOpening"
+      component={SingerOpening}
+      durationInFrames={277}
+      fps={fps}
+      width={2560}
+      height={1440}
+    />
     <Composition
       id="SongContinuation"
       component={SongContinuation}

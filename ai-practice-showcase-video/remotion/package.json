@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "render": "node render.mjs",
+    "render:08-1": "node render-08-1.mjs",
     "render:demo": "node render-demo.mjs",
     "render:collaboration": "node render-collaboration.mjs",
     "render:wrap-up": "node render-demo.mjs --wrap-up",
