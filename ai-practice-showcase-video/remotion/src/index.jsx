@@ -5,6 +5,8 @@ import {LyricSubtitle} from './LyricSubtitle';
 import {Demo, demoFrames} from './Demo';
 import {Collaboration, collaborationFrames} from './Collaboration';
 import {SingerOpening} from './SingerOpening';
+import {SolutionTransition, transitionFrames} from './SolutionTransition';
+import {RevisionMontage, SolutionReveal, revealFrames, revisionMontageFrames} from './Revision';
 
 const width = 1920;
 const height = 1080;
@@ -50,6 +52,9 @@ function SongContinuation() {
 
 registerRoot(() => (
   <>
+    <Composition id="SolutionReveal" component={SolutionReveal} durationInFrames={revealFrames} fps={fps} width={width} height={height} />
+    <Composition id="SolutionTransition" component={SolutionTransition} durationInFrames={transitionFrames} fps={fps} width={width} height={height} />
+    <Composition id="RevisionMontage" component={RevisionMontage} durationInFrames={revisionMontageFrames} fps={fps} width={width} height={height} />
     <Composition
       id="SingerOpening"
       component={SingerOpening}
