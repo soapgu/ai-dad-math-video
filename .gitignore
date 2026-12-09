@@ -1,6 +1,10 @@
 # macOS Finder metadata
 .DS_Store
 
+# PowerPoint 临时锁定文件
+~$*.ppt
+~$*.pptx
+
 # 个人原始照片，仅保存在本地
 /rabbit-mom/intro-minimal/source/
 
